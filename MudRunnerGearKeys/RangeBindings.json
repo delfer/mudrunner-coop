@@ -1,0 +1,17 @@
+{
+  "GamepadPlayer": 1,
+  "Keyboard": {
+    "Low": "NumPad1",
+    "High": "NumPad3",
+    "Reverse": "Decimal",
+    "Auto": "NumPad2",
+    "Neutral": "NumPad0"
+  },
+  "Gamepad": {
+    "Low": "",
+    "High": "",
+    "Reverse": "",
+    "Auto": "",
+    "Neutral": ""
+  }
+}
