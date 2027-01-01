@@ -1,0 +1,11 @@
+*.exe
+*.dll
+*.zip
+*.sts
+*.stu
+*.log
+__pycache__/
+.venv/
+dist/
+*.ini
+*.bin
